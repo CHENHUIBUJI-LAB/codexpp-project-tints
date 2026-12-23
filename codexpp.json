@@ -1,0 +1,15 @@
+{
+  "id": "project-tints",
+  "engines": {
+    "codexpp": 1
+  },
+  "name": "项目底色",
+  "version": "0.1.0",
+  "description": "按项目名称自动分类配色。Alt 点击项目名可选自定义、自动或无底色。",
+  "renderer": [
+    "renderer.js"
+  ],
+  "permissions": {
+    "routes": []
+  }
+}
